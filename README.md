@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/deedy-resume-template?ref=github)
 
-![Deedy Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc43-1b0c-70fe-82a7-a4db806a8044/1796180456903.webp)
+![Deedy Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a1fc43-1b0c-70fe-82a7-a4db806a8044/1796180456903.webp)
 
 [Download the sample PDF](deedy-resume-template.pdf)
 
