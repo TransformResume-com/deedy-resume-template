@@ -10,6 +10,14 @@
 
 A clean, modern, single-column resume template inspired by the popular Deedy resume format and Jake's Resume. Designed to present professional experience, education, projects, and technical skills in a compact and well-organized layout. Its minimalist typography, clear section hierarchy, and efficient use of space make it particularly suitable for software developers, engineering students, and technology professionals. No LaTeX to compile: edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Deedy writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Deedy resume template, Deedy resume, Deedy CV, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
